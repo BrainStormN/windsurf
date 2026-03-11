@@ -1,0 +1,37 @@
+{
+  "chatgpt_desktop": {
+    "enabled": true,
+    "type": "desktop_app",
+    "access_method": "api_bridge",
+    "capabilities": [
+      "conversation",
+      "text_generation",
+      "code_explanation",
+      "document_analysis",
+      "multi_turn_chat"
+    ],
+    "api_endpoint": "http://localhost:5005",
+    "model": "gpt-4-turbo"
+  },
+  "github_copilot": {
+    "enabled": true,
+    "type": "ide_extension",
+    "access_method": "lsp_bridge",
+    "capabilities": [
+      "code_completion",
+      "code_generation",
+      "code_explanation",
+      "bug_detection",
+      "test_generation",
+      "documentation"
+    ],
+    "api_endpoint": "http://localhost:5006",
+    "model": "copilot-codex"
+  },
+  "integration": {
+    "auto_detect": true,
+    "prefer_copilot_for_code": true,
+    "prefer_chatgpt_for_chat": true,
+    "enable_0core_bridge": true
+  }
+}

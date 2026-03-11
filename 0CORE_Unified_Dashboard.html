@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>0CORE - Unified Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0f0f0f 0%, #1a1a2e 100%);
+            color: #ffffff;
+            min-height: 100vh;
+        }
+        
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(0, 212, 255, 0.1);
+            border-bottom: 2px solid #00d4ff;
+        }
+        
+        .logo {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #00d4ff;
+            margin-bottom: 10px;
+        }
+        
+        .status-bar {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .status-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .status-online {
+            color: #10b981;
+        }
+        
+        .status-indicator {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: currentColor;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        
+        .main-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 30px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 25px;
+            transition: all 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 212, 255, 0.2);
+            border-color: #00d4ff;
+        }
+        
+        .card-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #00d4ff;
+            margin-bottom: 15px;
+        }
+        
+        .metric {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .metric:last-child {
+            border-bottom: none;
+        }
+        
+        .metric-value {
+            font-weight: bold;
+            color: #10b981;
+        }
+        
+        .action-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            background: linear-gradient(135deg, #00d4ff, #0099cc);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            text-align: center;
+        }
+        
+        .action-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(0, 212, 255, 0.4);
+        }
+        
+        .quick-actions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            padding: 30px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .collaboration-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #8b5cf6, #6366f1);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-left: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .main-grid {
+                grid-template-columns: 1fr;
+                padding: 15px;
+            }
+            
+            .logo {
+                font-size: 2rem;
+            }
+            
+            .status-bar {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">OCORE</div>
+        <div style="color: #888; margin-bottom: 20px;">Unified AI Orchestration Dashboard</div>
+        
+        <div class="status-bar">
+            <div class="status-item status-online">
+                <div class="status-indicator"></div>
+                <span>OpenClaw: Online</span>
+            </div>
+            <div class="status-item status-online">
+                <div class="status-indicator"></div>
+                <span>Ollama: Online</span>
+            </div>
+            <div class="status-item status-online">
+                <div class="status-indicator"></div>
+                <span>N8N: Online</span>
+            </div>
+            <div class="status-item status-online">
+                <div class="status-indicator"></div>
+                <span>Anti-Gravity: Connected</span>
+                <span class="collaboration-badge">COLLAB</span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="main-grid">
+        <div class="card">
+            <div class="card-title">Active Agents</div>
+            <div class="metric">
+                <span>Transcription Agent</span>
+                <span class="metric-value">Active</span>
+            </div>
+            <div class="metric">
+                <span>NLP Analysis Agent</span>
+                <span class="metric-value">Active</span>
+            </div>
+            <div class="metric">
+                <span>Workflow Orchestrator</span>
+                <span class="metric-value">Active</span>
+            </div>
+            <div class="metric">
+                <span>ComfyUI Artist</span>
+                <span class="metric-value">Active</span>
+            </div>
+            <div class="metric">
+                <span>Research Scholar</span>
+                <span class="metric-value">Active</span>
+            </div>
+            <div class="metric">
+                <span>Anti-Gravity Bridge</span>
+                <span class="metric-value">Connected</span>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-title">Available Skills</div>
+            <div class="metric">
+                <span>Multi-Engine Transcription</span>
+                <span class="metric-value">Ready</span>
+            </div>
+            <div class="metric">
+                <span>NLP Analysis Suite</span>
+                <span class="metric-value">Ready</span>
+            </div>
+            <div class="metric">
+                <span>YouTube Processing</span>
+                <span class="metric-value">Ready</span>
+            </div>
+            <div class="metric">
+                <span>N8N Workflow Automation</span>
+                <span class="metric-value">Ready</span>
+            </div>
+            <div class="metric">
+                <span>ComfyUI Media Processing</span>
+                <span class="metric-value">Ready</span>
+            </div>
+            <div class="metric">
+                <span>RAG Knowledge Retrieval</span>
+                <span class="metric-value">Ready</span>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-title">System Metrics</div>
+            <div class="metric">
+                <span>Total Processed</span>
+                <span class="metric-value">1,247</span>
+            </div>
+            <div class="metric">
+                <span>Active Transcoders</span>
+                <span class="metric-value">3</span>
+            </div>
+            <div class="metric">
+                <span>Queue Length</span>
+                <span class="metric-value">12</span>
+            </div>
+            <div class="metric">
+                <span>Processing Speed</span>
+                <span class="metric-value">2.4x</span>
+            </div>
+            <div class="metric">
+                <span>System Health</span>
+                <span class="metric-value">94%</span>
+            </div>
+            <div class="metric">
+                <span>Uptime</span>
+                <span class="metric-value">2h 34m</span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="quick-actions">
+        <a href="http://localhost:18789" class="action-btn" target="_blank">OpenClaw Dashboard</a>
+        <a href="http://localhost:11434" class="action-btn" target="_blank">Ollama Interface</a>
+        <a href="http://localhost:5678" class="action-btn" target="_blank">N8N Workflows</a>
+        <a href="http://localhost:8188" class="action-btn" target="_blank">ComfyUI Studio</a>
+    </div>
+    
+    <div class="footer">
+        <p>0CORE v2.0 - Collaborative AI Orchestration System</p>
+        <p>OpenClaw + Ollama + Anti-Gravity IDE Integration</p>
+        <p style="margin-top: 10px; color: #00d4ff;">Remote Access: Configure Tailscale for phone/laptop control</p>
+    </div>
+</body>
+</html>

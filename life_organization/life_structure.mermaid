@@ -1,0 +1,93 @@
+
+graph TD
+    subgraph "LIFE ORGANIZATION SYSTEM"
+        subgraph "COMPANIES"
+            COMPANY1[Company 1]
+            COMPANY2[Company 2] 
+            COMPANY3[Company 3]
+        end
+        
+        subgraph "PROJECTS"
+            PROJ1[Project 1.1]
+            PROJ2[Project 1.2]
+            PROJ3[Project 2.1]
+            PROJ4[Project 3.1]
+        end
+        
+        subgraph "PRODUCTS"
+            PROD1[Product 1]
+            PROD2[Product 2]
+        end
+        
+        subgraph "SERVICES"
+            SERV1[Service 1]
+            SERV2[Service 2]
+        end
+        
+        subgraph "RESEARCH"
+            RES1[Research 1]
+            RES2[Research 2]
+        end
+        
+        subgraph "CONCEPTS"
+            CONC1[Concept 1]
+            CONC2[Concept 2]
+        end
+        
+        subgraph "VISIONS"
+            VIS1[Vision 1]
+            VIS2[Vision 2]
+        end
+        
+        subgraph "PERSONAL LIFE"
+            PERSONAL[Personal Growth]
+            RELATIONSHIPS[Relationships]
+            FINANCES[Financial Health]
+            MUSIC[Music Creation]
+        end
+        
+        subgraph "INFRASTRUCTURE"
+            FARM[Farming Operations]
+            BIOFUEL[Biofuel Production]
+            NONPROFIT[Nonprofit Impact]
+            BOOK[Book Project]
+        end
+        
+        %% Connections
+        COMPANY1 --> PROJ1
+        COMPANY1 --> PROJ2
+        COMPANY2 --> PROJ3
+        COMPANY3 --> PROJ4
+        
+        PROJ1 --> PROD1
+        PROJ2 --> SERV1
+        PROJ3 --> PROD2
+        PROJ4 --> SERV2
+        
+        RES1 --> CONC1
+        RES2 --> CONC2
+        
+        CONC1 --> VIS1
+        CONC2 --> VIS2
+        
+        PERSONAL --> RELATIONSHIPS
+        PERSONAL --> FINANCES
+        
+        FARM --> BIOFUEL
+        NONPROFIT --> BOOK
+        
+        %% Styling
+        classDef company fill:#ff9999,stroke:#333,stroke-width:2px
+        classDef project fill:#99ccff,stroke:#333,stroke-width:2px
+        classDef product fill:#99ff99,stroke:#333,stroke-width:2px
+        classDef service fill:#ffcc99,stroke:#333,stroke-width:2px
+        classDef personal fill:#cc99ff,stroke:#333,stroke-width:2px
+        classDef infrastructure fill:#ffcccc,stroke:#333,stroke-width:2px
+        
+        class COMPANY1,COMPANY2,COMPANY3 company
+        class PROJ1,PROJ2,PROJ3,PROJ4 project
+        class PROD1,PROD2 product
+        class SERV1,SERV2 service
+        class PERSONAL,RELATIONSHIPS,FINANCES,MUSIC personal
+        class FARM,BIOFUEL,NONPROFIT,BOOK infrastructure
+    end

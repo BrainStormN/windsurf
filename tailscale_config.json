@@ -1,0 +1,43 @@
+{
+  "network_name": "0CORE-Local-Network",
+  "local_machine": "0core-desktop",
+  "services": {
+    "openclaw": {
+      "port": 18789,
+      "protocol": "http"
+    },
+    "ollama": {
+      "port": 11434,
+      "protocol": "http"
+    },
+    "n8n": {
+      "port": 5678,
+      "protocol": "http"
+    },
+    "comfyui": {
+      "port": 8188,
+      "protocol": "http"
+    },
+    "0core_ui": {
+      "port": 5002,
+      "protocol": "http"
+    }
+  },
+  "access_control": {
+    "devices": [
+      "phone",
+      "laptop",
+      "tablet"
+    ],
+    "permissions": [
+      "view",
+      "control",
+      "execute"
+    ]
+  },
+  "security": {
+    "require_auth": true,
+    "allowed_ips": [],
+    "encryption": "wireguard"
+  }
+}

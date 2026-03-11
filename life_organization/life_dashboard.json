@@ -1,0 +1,90 @@
+{
+  "created": "2026-03-11T03:17:48.332335",
+  "last_updated": "2026-03-11T03:17:48.332335",
+  "areas": {
+    "companies": {
+      "status": "organizing",
+      "count": 0,
+      "momentum": 0
+    },
+    "projects": {
+      "status": "organizing",
+      "count": 0,
+      "momentum": 0
+    },
+    "products": {
+      "status": "organizing",
+      "count": 0,
+      "momentum": 0
+    },
+    "services": {
+      "status": "organizing",
+      "count": 0,
+      "momentum": 0
+    },
+    "research": {
+      "status": "organizing",
+      "count": 0,
+      "momentum": 0
+    },
+    "concepts": {
+      "status": "organizing",
+      "count": 0,
+      "momentum": 0
+    },
+    "visions": {
+      "status": "organizing",
+      "count": 0,
+      "momentum": 0
+    },
+    "personal": {
+      "status": "critical",
+      "count": 0,
+      "momentum": 0
+    },
+    "relationships": {
+      "status": "organizing",
+      "count": 0,
+      "momentum": 0
+    },
+    "finances": {
+      "status": "critical",
+      "count": 0,
+      "momentum": 0
+    },
+    "music": {
+      "status": "organizing",
+      "count": 0,
+      "momentum": 0
+    },
+    "infrastructure": {
+      "status": "organizing",
+      "count": 0,
+      "momentum": 0
+    },
+    "farming": {
+      "status": "organizing",
+      "count": 0,
+      "momentum": 0
+    },
+    "biofuel": {
+      "status": "organizing",
+      "count": 0,
+      "momentum": 0
+    },
+    "nonprofit": {
+      "status": "organizing",
+      "count": 0,
+      "momentum": 0
+    },
+    "book": {
+      "status": "organizing",
+      "count": 0,
+      "momentum": 0
+    }
+  },
+  "overall_status": "chaos_to_clarity",
+  "momentum_score": 0,
+  "worthiness_score": 0,
+  "next_actions": []
+}

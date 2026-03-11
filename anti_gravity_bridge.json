@@ -1,0 +1,19 @@
+{
+  "bridge_name": "0CORE-AntiGravity-Collaboration",
+  "local_endpoint": "http://127.0.0.1:18789",
+  "antigravity_endpoint": "https://antigravity-ide.google.com/api/collaborate",
+  "collaboration_mode": "bidirectional",
+  "sync_interval": 5,
+  "shared_resources": [
+    "agents",
+    "skills",
+    "workflows",
+    "knowledge_base"
+  ],
+  "commands": {
+    "send_to_antigravity": "share_project_context",
+    "receive_from_antigravity": "receive_ide_suggestions",
+    "sync_agents": "synchronize_agent_states",
+    "collaborative_task": "execute_joint_task"
+  }
+}
